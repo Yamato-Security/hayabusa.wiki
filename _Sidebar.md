@@ -13,6 +13,7 @@
 
 - [[Command Line Options]]
 - [[Usage Examples]]
+- [[Hayabusa Output]]
 - [[Pivot Keyword Generator]]
 
 ## Hayabusa Rule
@@ -46,6 +47,7 @@
 
 - [[コマンドラインオプション]]
 - [[利用例]]
+- [[Hayabusaの出力]]
 - [[ピボットキーワードの作成]]
 
 ## Hayabusaルール
