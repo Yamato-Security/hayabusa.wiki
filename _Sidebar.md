@@ -1,8 +1,8 @@
 # Hayabusa
 
 ## General
-- ### [[About Hayabusa]]
-  - ### [[Main Goals]]
-- ### [[Running Hayabusa]]
+- [[About Hayabusa]]
+  - [[Main Goals]]
+- [[Running Hayabusa]]
 
 ## Hayabusa Rule
