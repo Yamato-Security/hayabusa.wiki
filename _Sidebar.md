@@ -9,9 +9,11 @@
 
 - [[Running Hayabusa]]
 
-## Run Hayabusa
+## Usage
 
-- [[Usage]]
+- [[Command Line Options]]
+- [[Usage Examples]]
+- [[Pivot Keyword Generator]]
 
 ## Hayabusa Rule
 
