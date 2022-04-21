@@ -17,4 +17,4 @@ Hayabusaルールは、Windowsのイベントログ解析専用に設計され�
 
 ---
 
-Translated [[Hayabusa v.s. Coverted Sigma Rules]]
+Translated [[Hayabusa v.s. Converted Sigma Rules]]
