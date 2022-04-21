@@ -26,4 +26,4 @@ Hayabusaルールのディレクトリ構造は、3つのディレクトリに�
 
 ---
 
-Translated [[Hayabusa Rule]]
+Translated [[Hayabusa Rules]]
