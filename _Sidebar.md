@@ -26,4 +26,4 @@
 ## Other
 
 - [[Testing Hayabusa on Sample Evtx Files]]
-- [[Related Project & Community hayabusa documentation]]
+- [[Related Project and Community hayabusa documentation]]
