@@ -27,3 +27,37 @@
 
 - [[Testing Hayabusa on Sample Evtx Files]]
 - [[Related Project and Community hayabusa documentation]]
+
+
+
+<details>
+<summary>日本語版はこちら(Japanese Translation ver.)</summary>
+
+## Hayabusaについて
+
+- [[Hayabusaについて]]
+  - [[主な目的]]
+
+## 準備
+
+- [[Hayabusaの準備]]
+
+## 使用方法
+
+- [[コマンドラインオプション]]
+- [[利用例]]
+- [[ピボットキーワードの作成]]
+
+## Hayabusaルール
+
+- [[Hayabusaルール]]
+  - [[Hayabusa v.s. 変換されたSigmaルール]]
+- [[検知ルールのチューニング]]
+- [[検知レベルのlevelチューニング]]
+- [[イベントIDフィルタリング]]
+
+## その他
+
+- [[サンプルevtxファイルでHayabusaをテストする]]
+- [[関連プロジェクト及びコミュニティによるドキュメント]]
+</details>
