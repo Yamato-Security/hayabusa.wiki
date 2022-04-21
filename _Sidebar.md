@@ -28,9 +28,8 @@
 
 - [[Testing Hayabusa on Sample Evtx Files]]
 - [[Related Project and Community hayabusa documentation]]
-
-
-
+- [[Screenshots]]
+<br>
 <details>
 <summary>日本語版はこちら(Japanese Translation ver.)</summary>
 
