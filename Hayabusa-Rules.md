@@ -1,4 +1,3 @@
-## Hayabusa Rules
 
 Hayabusa detection rules are written in a sigma-like YML format and are located in the `rules` folder. In the future, we plan to host the rules at [https://github.com/Yamato-Security/hayabusa-rules](https://github.com/Yamato-Security/hayabusa-rules) so please send any issues and pull requests for rules there instead of the main hayabusa repository.
 
@@ -22,53 +21,3 @@ Rules are further seperated into directories by log type (Example: Security, Sys
 * Event example: `4776_NTLM-LogonToLocalAccount.yml`
 
 Please check out the current rules to use as a template in creating new ones or for checking the detection logic.
-
-## Hayabusa v.s. Converted Sigma Rules
-
-Sigma rules need to first be converted to hayabusa rule format explained [here](https://github.com/Yamato-Security/hayabusa-rules/blob/main/tools/sigmac/README.md). 
-Most rules are compatible with the sigma format so you can use them just like sigma rules to convert to other SIEM formats.
-Hayabusa rules are designed solely for Windows event log analysis and have the following benefits:
-
-1. An extra `details` field to display additional information taken from only the useful fields in the log.
-2. They are all tested against sample logs and are known to work. 
-   > Some sigma rules may not work as intended due to bugs in the conversion process, unsupported features, or differences in implementation (such as in regular expressions).
-3. Extra aggregators not found in sigma, such as `|equalsfield`.
-
-**Limitations**: To our knowledge, hayabusa provides the greatest support for sigma rules out of any open source Windows event log analysis tool, however, there are still rules that are not supported:
-
-1. Rules that use regular expressions that do not work with the [Rust regex crate](https://docs.rs/regex/1.5.4/regex/)
-2. Aggregation expressions besides `count` in the [sigma rule specification](https://github.com/SigmaHQ/sigma/wiki/Specification).
-3. Rules that use `|near`.
-
-## Detection Rule Tuning
-
-Like firewalls and IDSes, any signature-based tool will require some tuning to fit your environment so you may need to permanently or temporarily exclude certain rules.
-
-You can add a rule ID (Example: `4fe151c2-ecf9-4fae-95ae-b88ec9c2fca6`) to `rules/config/exclude_rules.txt` in order to ignore any rule that you do not need or cannot be used.
-
-You can also add a rule ID to `rules/config/noisy_rules.txt` in order to ignore the rule by default but still be able to use the rule with the `-n` or `--enable-noisy-rules` option.
-
-## Detection Level Tuning
-
-Hayabusa and Sigma rule authors will determine the risk level of the alert when writing their rules.
-However, the actual risk level will differ between environments.
-You can tune the risk level of the rules by adding them to `./rules/config/level_tuning.txt` and executing `hayabusa.exe --level-tuning` which will update the `level` line in the rule file.
-Please note that the rule file will be updated directly.
-
-`./rules/config/level_tuning.txt` sample line:
-
-```
-id,new_level
-00000000-0000-0000-0000-000000000000,informational # sample level tuning line
-```
-
-In this case, the risk level of the rule with an `id` of `00000000-0000-0000-0000-000000000000` in the rules directory will have its `level` rewritten to `informational`.
-
-## Event ID Filtering
-
-You can filter on event IDs by placing event ID numbers in `config/target_eventids.txt`.
-This will increase performance so it is recommended if you only need to search for certain IDs.
-
-We have provided a sample ID filter list at [`config/target_eventids_sample.txt`](https://github.com/Yamato-Security/hayabusa/blob/main/config/target_eventids_sample.txt) created from the `EventID` fields in all of the rules as well as IDs seen in actual results.
-
-Please use this list if you want the best performance but be aware that there is a slight possibility for missing events (false negatives). 
