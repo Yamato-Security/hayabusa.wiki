@@ -15,6 +15,7 @@
 - [[Usage Examples]]
 - [[Hayabusa Output]]
 - [[Pivot Keyword Generator]]
+- [[Importing Results Into Elastic Stack]]
 
 ## Hayabusa Rule
 
@@ -48,6 +49,7 @@
 - [[利用例]]
 - [[Hayabusaの出力]]
 - [[ピボットキーワードの作成]]
+- [[Elastic Stackへのインポート]]
 
 ## Hayabusaルール
 
@@ -56,6 +58,7 @@
 - [[検知ルールのチューニング]]
 - [[検知レベルのlevelチューニング]]
 - [[イベントIDフィルタリング]]
+
 
 ## その他
 
