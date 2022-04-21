@@ -58,4 +58,6 @@ macOSの環境設定から「セキュリティとプライバシー」を開き
 
 これで実行できるようになります。
 
+---
+
 Translated [[Running Hayabusa]]
