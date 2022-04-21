@@ -18,7 +18,7 @@
 ## Hayabusa Rule
 
 - [[Hayabusa Rules]]
-  - [[Hayabusa v.s. Coverted Sigma Rules]]
+  - [[Hayabusa v.s. Converted Sigma Rules]]
 - [[Detection Rule Tuning]]
 - [[Detection Level Tuning]]
 - [[Event ID Filtering]]
