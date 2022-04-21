@@ -6,7 +6,7 @@ Please read [the hayabusa-rules repository README](https://github.com/Yamato-Sec
 All of the rules from the hayabusa-rules repository should be placed in the `rules` folder.
 `informational` level rules are considered `events`, while anything with a `level` of `low` and higher are considered `alerts`.
 
-The hayabusa rule directory structure is separated into 3 directories:
+The hayabusa rule directory structure is separated into 4 directories:
 
 * `default`: logs that are turned on in Windows by default.
 * `non-default`: logs that need to be turned on through group policy, security baselines, etc...
