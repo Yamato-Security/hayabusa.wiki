@@ -49,7 +49,7 @@
 - [[利用例]]
 - [[Hayabusaの出力]]
 - [[ピボットキーワードの作成]]
-- [[Elastic Stackへのインポート]]
+- [[Elastic Stackへのデータインポート]]
 
 ## Hayabusaルール
 
