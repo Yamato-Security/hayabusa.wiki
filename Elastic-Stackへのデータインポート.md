@@ -119,7 +119,7 @@ KQLによるフィルタで、以下の例の通り、イベントやアラー�
 
 ![Hayabussa Dashboard-2](https://github.com/Yamato-Security/hayabusa/blob/main/doc/ElasticStackImport/18-HayabusaDashboard-2.png)
 
-## 今後の展望Future Plans
+## 今後の展望
 
 SOF-ELK用のHayabusa logstashパーサーとダッシュボードを作成予定です。この機能でHayabusaのCSVの結果ファイルをディレクトリにコピーするだけでログの取り込みができるようになる予定です。
 
