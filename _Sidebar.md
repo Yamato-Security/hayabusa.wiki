@@ -16,7 +16,7 @@
 - [[Hayabusa Output]]
 - [[Importing Results Into Elastic Stack]]
 
-## Hayabusa Rule
+## Hayabusa Rules
 
 - [[Hayabusa Rules]]
   - [[Hayabusa v.s. Converted Sigma Rules]]
