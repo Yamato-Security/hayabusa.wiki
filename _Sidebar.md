@@ -14,7 +14,6 @@
 - [[Command Line Options]]
 - [[Usage Examples]]
 - [[Hayabusa Output]]
-- [[Pivot Keyword Generator]]
 - [[Importing Results Into Elastic Stack]]
 
 ## Hayabusa Rule
